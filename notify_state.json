@@ -2376,6 +2376,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "75364": {
+      "title": "Umarekawatta Kensei, Kenshi ga Reiguu sareru Majutsu Shijou Shugi no Gakuen de Musou suru",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "75565": {
       "title": "Wangyou: Shen Ji Cike, Wo Ji Shi Anying",
       "pub": "",
@@ -2813,7 +2819,13 @@
       "pub": "",
       "mbId": null,
       "newsCount": 0
+    },
+    "79447": {
+      "title": "Hogamdoro Skill Boksa!",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
     }
   },
-  "updatedAt": "2026-11-29T23:01:34.464Z"
+  "updatedAt": "2026-11-30T23:01:38.456Z"
 }
