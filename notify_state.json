@@ -1134,6 +1134,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "62492": {
+      "title": "Eoreumkkot Gisa",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "62522": {
       "title": "Myeolmang Ihuui Segye",
       "pub": "",
@@ -2827,5 +2833,5 @@
       "newsCount": 0
     }
   },
-  "updatedAt": "2026-12-04T23:01:40.360Z"
+  "updatedAt": "2026-12-05T23:01:39.063Z"
 }
