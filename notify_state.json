@@ -2568,6 +2568,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "77351": {
+      "title": "Jimi na Oji-san, Jitsu wa Eiyuu Deshita. Jikaku ga nai Mama Musou Shitetara, Mei no Dungeon Haishin de Sarasareteta You desu",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "77402": {
       "title": "Zense wa Reikoku Koutei, Konse wa Youjo",
       "pub": "",
@@ -2845,5 +2851,5 @@
       "newsCount": 0
     }
   },
-  "updatedAt": "2026-12-07T23:01:38.295Z"
+  "updatedAt": "2026-12-08T23:01:42.097Z"
 }
