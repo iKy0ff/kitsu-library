@@ -306,6 +306,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "41286": {
+      "title": "Buta Koushaku ni Tensei Shitakara, Kondo wa Kimi ni Suki to Iitai",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "41291": {
       "title": "Sokushi Cheat ga Saikyou Sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.",
       "pub": "",
@@ -2616,6 +2622,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "77778": {
+      "title": "Sesange Nappeun Yeongaeneun Eopda",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "77799": {
       "title": "Yuusha Party wo Kubi ni Natta node Kokyou ni Kaettara, Member Zenin ga Tsuite Kitan da ga",
       "pub": "",
@@ -2714,6 +2726,12 @@
     },
     "78314": {
       "title": "Game Chishiki de Saikyou ni Natta Mob Heishi wa, Shin no Jitsuryoku wo Kakushitai",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
+    "78316": {
+      "title": "Na Honja EX-geup Sohwansu",
       "pub": "",
       "mbId": null,
       "newsCount": 0
@@ -2838,8 +2856,20 @@
       "mbId": null,
       "newsCount": 0
     },
+    "79270": {
+      "title": "Na Honja Sword Master",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "79274": {
       "title": "Dragon Yeochini Gwihwanhaetda",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
+    "79380": {
+      "title": "Error The Echo",
       "pub": "",
       "mbId": null,
       "newsCount": 0
@@ -2851,5 +2881,5 @@
       "newsCount": 0
     }
   },
-  "updatedAt": "2026-12-08T23:01:42.097Z"
+  "updatedAt": "2026-12-09T23:01:38.377Z"
 }
