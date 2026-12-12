@@ -1692,6 +1692,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "68589": {
+      "title": "Kaifuku Shoku no Akuyaku Reijou",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "68605": {
       "title": "Astral Online: Maou no Noroi de Saikyou Bishoujo ni Natta Ore, Saijaku Shoku da ga Cheat Skill de Chou Seichou Shite Musou Suru",
       "pub": "",
@@ -2887,5 +2893,5 @@
       "newsCount": 0
     }
   },
-  "updatedAt": "2026-12-11T23:01:46.000Z"
+  "updatedAt": "2026-12-12T23:01:40.085Z"
 }
