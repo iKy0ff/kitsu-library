@@ -366,6 +366,12 @@
       "mbId": null,
       "newsCount": 0
     },
+    "54075": {
+      "title": "Saikyou no Kurokishi, Sentou Maid ni Tenshoku shimashita",
+      "pub": "",
+      "mbId": null,
+      "newsCount": 0
+    },
     "54085": {
       "title": "Ore dake Haireru Kakushi Dungeon: Kossori Kitaete Sekai Saikyou",
       "pub": "",
@@ -2917,5 +2923,5 @@
       "newsCount": 0
     }
   },
-  "updatedAt": "2026-12-22T23:01:55.509Z"
+  "updatedAt": "2026-12-23T23:01:52.378Z"
 }
